@@ -23,7 +23,7 @@ public class GT4500 implements SpaceShip {
 
     public boolean fireLaser(FiringMode firingMode) {
         // TODO not implemented yet
-        return false;
+        return false; // ez nem hajtódott végre a tesztek során
     }
 
     /**
@@ -68,7 +68,7 @@ public class GT4500 implements SpaceShip {
                 } else {
                     // try to fire the primary first
                     if (!primaryTorpedoStore.isEmpty()) {
-                        firingSuccess = primaryTorpedoStore.fire(1);
+                        firingSuccess = primaryTorpedoStore.fire(1); // ez nem hajtódott végre a tesztek során
                         wasPrimaryFiredLast = true;
                     } else {
                         // although secondary was fired last time, but primary is empty
